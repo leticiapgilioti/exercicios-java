@@ -10,13 +10,6 @@ Classes que calculam área e outras medidas de figuras geométricas:
 ### `jogo-da-velha/`
 Jogo da velha no terminal contra o computador, que tenta **bloquear** as suas jogadas para não perder.
 
-## ▶️ Como rodar
-Com o JDK instalado:
-```bash
-cd jogo-da-velha
-javac -d . *.java
-java jogodavelha.Main
-```
 
 ## 🛠️ Tecnologias
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
