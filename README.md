@@ -13,6 +13,3 @@ Jogo da velha no terminal contra o computador, que tenta **bloquear** as suas jo
 
 ## 🛠️ Tecnologias
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-## 👩‍💻 Autora
-Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
